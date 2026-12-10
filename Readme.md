@@ -88,6 +88,7 @@ Contributions are welcome - see the [contribution guidelines](contributing.md)
 ## Rendering
 
 - [voxl](https://github.com/rools/voxl) :computer: A fast renderer using Google's Highway for acceleration
+- [Metacube](https://github.com/metacube-games/metacube.games) :computer: MIT open-source 16.7M-block multiplayer 3D voxel browser MMO using a C++20/WebAssembly chunked greedy mesher and Three.js WebGL2 ([live](https://play.metacube.games))
 - [Fast Ray Box Intersections](http://www.jcgt.org/published/0007/03/04/) :computer: :page_facing_up: A Ray-Box Intersection Algorithm and
 Efficient Dynamic Voxel Rendering
 - [Voxel Rendering Techniques](https://medium.com/@fogleman/voxel-rendering-techniques-fa8d869457ca) :page_facing_up: Optimal triangulation & more
